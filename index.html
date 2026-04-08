@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Roblox 吉拿棒賽跑大賽 | Floptrapica University</title>
+    <meta name="description" content="報名參加由 Floptrapica University 主辦的 Roblox 吉拿棒賽跑大賽！在糖霜的賽道上盡情狂奔！">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600;700&family=Noto+Sans+TC:wght@400;500;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="loading">
+    <div id="preloader">
+        <div class="loader-crown">👑</div>
+        <p>Loading the Slay...</p>
+    </div>
+
+    <!-- Custom Cursor -->
+    <div id="cursor-dot"></div>
+    <div id="cursor-outline"></div>
+
+    <!-- Scroll Progress -->
+    <div class="progress-container">
+        <div id="progress-churro"></div>
+    </div>
+
+    <!-- Background Animated Blobs -->
+    <div class="bg-blobs">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+        <div class="blob blob-3"></div>
+    </div>
+
+    <header class="navbar">
+        <div class="logo">
+            <span>Floptrapica Uni</span>
+            <span class="shady-note">(Stay Sassy)</span>
+        </div>
+        <nav>
+            <a href="#about" data-zh="活動(真心)簡介" data-en="About (Real Talk)">About (Real Talk)</a>
+            <a href="#schedule" data-zh="爭奇鬥艷" data-en="The Runway">The Runway</a>
+            <a href="#location" data-zh="打卡聖地" data-en="The Spot">The Spot</a>
+        </nav>
+        <div class="header-right">
+            <button class="lang-toggle" onclick="toggleLanguage()">ZH / EN</button>
+            <button class="cta-btn small-cta" onclick="scrollToRegister()" data-zh="閃耀加入" data-en="Join The Slay">Join
+                The Slay</button>
+        </div>
+    </header>
+
+    <main>
+        <div class="sparkle-overlay"></div>
+
+        <!-- Floating Sticker Memes -->
+        <div class="sticker sticker-1" style="--img: url('imege/1.jpg')"></div>
+        <div class="sticker sticker-2" style="--img: url('imege/2.jpg')"></div>
+        <div class="sticker sticker-3" style="--img: url('imege/3.jpg')"></div>
+        <div class="sticker sticker-4" style="--img: url('imege/4.jpg')"></div>
+
+        <section class="hero">
+            <div class="hero-content">
+                <span class="badge" data-zh="Floptrapica University 華麗呈現"
+                    data-en="Floptrapica University Presents">Floptrapica University Presents</span>
+                <h1 class="hero-title reveal-text" data-zh="Roblox<br>吉拿棒閃耀大賽" data-en="Roblox<br>Churro Slay-Race">
+                    Roblox<br>Churro Slay-Race</h1>
+                <p class="slogan reveal-text" data-zh="誰說賽跑不能優雅？在 Floptropica，我們比速度，更比態度！雖然大家是姊妹，但那座獎盃寫的是我的名字。"
+                    data-en="Who says racing can't be elegant? In Floptropica, we've got the speed and the attitude. We're all besties, but that trophy definitely has MY name on it.">
+                    Who says racing can't be elegant? In Floptropica, we've got the speed and the attitude. We're all
+                    besties, but that trophy definitely has MY name on it.</p>
+                <div class="hero-buttons">
+                    <button class="cta-btn primary-cta" data-zh="立即領取皇冠" data-en="Claim My Crown">Claim My
+                        Crown</button>
+                    <a href="#about" class="secondary-btn" data-zh="了解更多(八卦)" data-en="See The Tea">See The Tea</a>
+                </div>
+            </div>
+            <div class="hero-image-wrapper floating-sass">
+                <div class="image-decoration"></div>
+                <img src="assets/hero-image.png" alt="Roblox 吉拿棒賽跑" class="hero-image">
+            </div>
+        </section>
+
+        <section id="about" class="about">
+            <div class="bg-text">REVEAL</div>
+            <div class="section-header reveal-sass">
+                <h2 data-zh="賽事(與人生)簡介" data-en="The Slay-opsis">The Slay-opsis</h2>
+                <p data-zh="只有最自信的靈魂，才能在糖粉與岩漿中優雅倖存"
+                    data-en="Only the most polished souls survive the sugar and the spice">Only the most polished souls
+                    survive the sugar and the spice</p>
+            </div>
+            <div class="about-grid">
+                <div class="about-card glass reveal-sass">
+                    <div class="card-tag" data-zh="重點 01" data-en="TOP 1">重點 01</div>
+                    <div class="icon-wrapper">✨</div>
+                    <h3 data-zh="主角光環：氣場全開" data-en="Main Character Manifest">Main Character Manifest</h3>
+                    <p data-zh="如果你在起點線沒感受到閃光燈，那是因為你還沒準備好。這不只是賽跑，更是你的個人秀。記住，岩漿是溫柔的導師，它會教你如何優雅地重生。"
+                        data-en="If you don't feel the camera flashes at the start, you're not ready. This is your runway. Remember, the lava is just a warm mentor teaching you how to respawn with style.">
+                        If you don't feel the camera flashes at the start, you're not ready. This is your runway.
+                        Remember, the lava is just a warm mentor teaching you how to respawn with style.</p>
+                </div>
+                <div class="about-card glass reveal-sass" style="transition-delay: 0.15s;">
+                    <div class="card-tag" data-zh="重點 02" data-en="TOP 2">重點 02</div>
+                    <div class="icon-wrapper">👑</div>
+                    <h3 data-zh="女王待遇：唯一真神" data-en="Royal Rewards Only">Royal Rewards Only</h3>
+                    <p data-zh="亞軍是什麼？我們只知道獲勝者的名字。贏家將獲得獨一無二的吉拿棒噴灑洗禮，以及全校為期一個月的嫉妒目光（這才是真正的獎勵）。"
+                        data-en="What is a 'runner-up'? We only memorize the winner's name. Victory comes with a churro-dust baptism and a month of envy from the entire campus.">
+                        What is a 'runner-up'? We only memorize the winner's name. Victory comes with a churro-dust
+                        baptism and a month of envy from the entire campus.</p>
+                </div>
+                <div class="about-card glass reveal-sass" style="transition-delay: 0.3s;">
+                    <div class="card-tag" data-zh="重點 03" data-en="TOP 3">重點 03</div>
+                    <div class="icon-wrapper">💅</div>
+                    <h3 data-zh="社交競技：法式沙龍" data-en="The Slay-tasy Party">The Slay-tasy Party</h3>
+                    <p data-zh="決賽後的糖粉派對才是真正的戰場。這不是休息，是社交競技的下半場。沒帶配套的包包？那你最好走後門進來，我們這不收普通人。"
+                        data-en="The after-race salon is the true battlefield. It's not a rest; it's the second half of social warfare. No matching accessories? You might want to use the back entrance.">
+                        The after-race salon is the true battlefield. It's not a rest; it's the second half of social
+                        warfare. No matching accessories? You might want to use the back entrance.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="schedule" class="schedule">
+            <div class="section-header reveal-sass">
+                <h2 data-zh="活動流程(美照清單)" data-en="The Runway Schedule">The Runway Schedule</h2>
+                <p data-zh="2026年 5月 20日 · 準備好閃亮登場" data-en="May 20, 2026 · Prepare To Shine">May 20, 2026 · Prepare To
+                    Shine</p>
+            </div>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="time">10:00 AM</div>
+                    <div class="content glass">
+                        <h3 data-zh="華麗揭幕" data-en="Grand Opening">Grand Opening</h3>
+                        <p data-zh="校長致詞。雖然大家都很想趕快開始，但基本的禮儀(還有拍照時間)還是要有。"
+                            data-en="Principal's speech. We all want to start, but etiquette (and selfie time) is a must.">
+                            Principal's speech. We all want to start, but etiquette (and selfie time) is a must.</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="time">11:00 AM</div>
+                    <div class="content glass">
+                        <h3 data-zh="初賽：優雅暖身" data-en="Round 1: Elegant Warmup">Round 1: Elegant Warmup</h3>
+                        <p data-zh="在吉拿棒障礙中保持優雅。前 50% 能晉級，其他人可以去當啦啦隊。"
+                            data-en="Keep your grace through the churro obstacles. Top 50% move on; the rest get to be cheerleaders.">
+                            Keep your grace through the churro obstacles. Top 50% move on; the rest get to be
+                            cheerleaders.</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="time">13:30 PM</div>
+                    <div class="content glass">
+                        <h3 data-zh="準決賽：糖粉風暴" data-en="Semi-Final: Sugar Storm">Semi-Final: Sugar Storm</h3>
+                        <p data-zh="賽道變得有些滑溜，就像你的前任一樣。考驗平衡感的時刻到了！"
+                            data-en="The track gets slippery—just like your ex. It's time to test your balance! ">The
+                            track gets slippery—just like your ex. It's time to test your balance! </p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="time">15:00 PM</div>
+                    <div class="content glass">
+                        <h3 data-zh="決賽：終極閃耀" data-en="Final: The Ultimate Shine">Final: The Ultimate Shine</h3>
+                        <p data-zh="衝向終點線！記得在跨過終點的一瞬間，一定要擺一個完美的姿勢。"
+                            data-en="Sprint to the finish! Make sure to strike a pose as you cross the line.">Sprint to
+                            the finish! Make sure to strike a pose as you cross the line.</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="time">17:00 PM</div>
+                    <div class="content glass">
+                        <h3 data-zh="頒獎與甜甜圈狂歡" data-en="Awards & Donut Slay">Awards & Donut Slay</h3>
+                        <p data-zh="慶祝冠軍誕生！不管輸贏，我們都要在派對上成為焦點。"
+                            data-en="Celebrate the winner! Win or lose, we're all going to be the center of attention at the party.">
+                            Celebrate the winner! Win or lose, we're all going to be the center of attention at the
+                            party.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="gallery" class="gallery">
+            <div class="section-header reveal-sass">
+                <h2 data-zh="精彩花絮 (與態度)" data-en="Highlights (And Attitude)">精彩花絮 (與態度)</h2>
+                <p data-zh="捕捉那些令人窒息的瞬間" data-en="Capturing those breathtaking moments">Capturing those breathtaking
+                    moments</p>
+            </div>
+            <div class="gallery-grid">
+                <div class="gallery-item glass reveal-sass">
+                    <img src="imege/1.jpg" alt="Flop Moment 1">
+                    <div class="gallery-caption" data-zh="當你的競爭對手跌進岩漿時" data-en="When your rival falls into the lava">
+                        當你的競爭對手跌進岩漿時</div>
+                </div>
+                <div class="gallery-item glass reveal-sass" style="transition-delay: 0.1s;">
+                    <img src="imege/2.jpg" alt="Flop Moment 2">
+                    <div class="gallery-caption" data-zh="保持冷靜，保持閃耀" data-en="Stay calm, stay fabulous">保持冷靜，保持閃耀</div>
+                </div>
+                <div class="gallery-item glass reveal-sass" style="transition-delay: 0.2s;">
+                    <img src="imege/3.jpg" alt="Flop Moment 3">
+                    <div class="gallery-caption" data-zh="這不只是賽跑，這是靈魂的碰撞"
+                        data-en="It's not just a race; it's a soul collision">這不只是賽跑，這是靈魂的碰撞</div>
+                </div>
+                <div class="gallery-item glass reveal-sass" style="transition-delay: 0.3s;">
+                    <img src="imege/4.jpg" alt="Flop Moment 4">
+                    <div class="gallery-caption" data-zh="贏家的視線永遠在前方" data-en="Winner's eyes are always on the prize">
+                        贏家的視線永遠在前方</div>
+                </div>
+            </div>
+        </section>
+
+        <section id="faq" class="faq">
+            <div class="section-header reveal-sass">
+                <h2 data-zh="新手疑難(八卦)解答" data-en="Sassy Wisdom (FAQ)">Sassy Wisdom (FAQ)</h2>
+                <p data-zh="如果你還在猶豫，說明你還不夠閃耀" data-en="If you're hesitating, you're not glowing enough">If you're
+                    hesitating, you're not glowing enough</p>
+            </div>
+            <div class="faq-container">
+                <div class="faq-item glass">
+                    <div class="faq-question">
+                        <span data-zh="我可以穿得很隨便參賽嗎？" data-en="Can I just wear whatever to the race?">Can I just wear
+                            whatever to the race?</span>
+                        <span class="faq-icon">💅</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p data-zh="寶貝，這是 Floptropica。如果你穿得像路人，安檢可能不會讓你進場。風格就是一切。"
+                            data-en="Honey, this is Floptropica. If you look like a pedestrian, security might not even let you in. Style is everything.">
+                            Honey, this is Floptropica. If you look like a pedestrian, security might not even let you
+                            in. Style is everything.</p>
+                    </div>
+                </div>
+                <div class="faq-item glass">
+                    <div class="faq-question">
+                        <span data-zh="輸了會有安慰獎嗎？" data-en="Are there participation awards?">Are there participation
+                            awards?</span>
+                        <span class="faq-icon">🍩</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p data-zh="有啊，你可以獲得「與冠軍合照」以及「看我吃吉拿棒」的榮耀。開玩笑的，我們有安慰甜甜圈。"
+                            data-en="Sure, you get the honor of taking a selfie with the winner and watching ME eat churros. Just kidding, we have consolation donuts.">
+                            Sure, you get the honor of taking a selfie with the winner and watching ME eat churros. Just
+                            kidding, we have consolation donuts.</p>
+                    </div>
+                </div>
+                <div class="faq-item glass">
+                    <div class="faq-question">
+                        <span data-zh="岩漿真的很熱嗎？" data-en="Is the lava actually hot?">Is the lava actually hot?</span>
+                        <span class="faq-icon">🔥</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p data-zh="不熱，它只是會溫柔地把你送回起點，順便幫你的妝容加深一點「曬傷妝」感。別試就對了。"
+                            data-en="Not really, it just gently sends you back to the start and gives your makeup a 'sunburnt' look. Just don't.">
+                            Not really, it just gently sends you back to the start and gives your makeup a 'sunburnt'
+                            look. Just don't.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="testimonials" class="testimonials">
+            <div class="section-header reveal-sass">
+                <h2 data-zh="昔日奪冠(傳奇)語錄" data-en="Legends of the Slay">Legends of the Slay</h2>
+            </div>
+            <div class="testimonial-grid">
+                <div class="testimonial-card glass floating-sass">
+                    <p class="quote">"I didn't choose the churro life, the churro life chose me (and my outfit was
+                        10/10)."</p>
+                    <div class="author">- Queen Jiafei</div>
+                </div>
+                <div class="testimonial-card glass floating-sass" style="animation-delay: -2s;">
+                    <p class="quote">"Running in high-perfomance pixels is an art. I'm the Picasso of this track."</p>
+                    <div class="author">- Slayter 9000</div>
+                </div>
+            </div>
+        </section>
+
+        <section id="podium" class="podium">
+            <div class="section-header reveal-sass">
+                <h2 data-zh="歷屆傳奇：口紅名人堂" data-en="Legendary Podium: The Lipstick Hall">歷屆傳奇：口紅名人堂</h2>
+                <p data-zh="這些姊妹不僅贏了比賽，更贏得了尊重" data-en="They didn't just win; they left a mark">這些姊妹不僅贏了比賽，更贏得了尊重</p>
+            </div>
+            <div class="podium-wrapper reveal-sass">
+                <!-- 2nd Place -->
+                <div class="podium-tier tier-2">
+                    <div class="winner-frame glass">
+                        <img src="imege/6.jpg" alt="Silver Diva">
+                        <div class="rank-badge silver">2</div>
+                    </div>
+                    <div class="lipstick-base silver"></div>
+                    <div class="winner-name">Diva X</div>
+                </div>
+                <!-- 1st Place -->
+                <div class="podium-tier tier-1">
+                    <div class="winner-frame glass">
+                        <img src="imege/5.jpg" alt="Gold Diva">
+                        <div class="rank-badge gold">1</div>
+                    </div>
+                    <div class="lipstick-base gold"></div>
+                    <div class="winner-name">Queen Jiafei</div>
+                </div>
+                <!-- 3rd Place -->
+                <div class="podium-tier tier-3">
+                    <div class="winner-frame glass">
+                        <img src="imege/7.jpg" alt="Bronze Diva">
+                        <div class="rank-badge bronze">3</div>
+                    </div>
+                    <div class="lipstick-base bronze"></div>
+                    <div class="winner-name">Slayster</div>
+                </div>
+            </div>
+            <!-- Decorative Floating Lipsticks -->
+            <div class="floating-lipstick lips-1">💄</div>
+            <div class="floating-lipstick lips-2">💄</div>
+            <div class="floating-lipstick lips-3">💄</div>
+        </section>
+
+        <section id="location" class="location">
+            <div class="location-content reveal-sass">
+                <div class="section-header align-left">
+                    <h2 data-zh="打卡資訊" data-en="The Spot Location">The Spot Location</h2>
+                    <p data-zh="讓我們在陽光下見面" data-en="Let's meet under the sun">Let's meet under the sun</p>
+                </div>
+                <div class="details-list">
+                    <div class="detail-item">
+                        <strong data-zh="📍 地點：" data-en="📍 Location:">📍 Location:</strong>
+                        <span data-zh="Floptropica (主島競技場)" data-en="Floptropica (Main Arena)">Floptropica (Main
+                            Arena)</span>
+                    </div>
+                    <div class="detail-item">
+                        <strong data-zh="🏢 主辦單位：" data-en="🏢 Organizer:">🏢 Organizer:</strong>
+                        <span data-zh="Floptrapica University 社交學系"
+                            data-en="Floptrapica University Social Dept">Floptrapica University Social Dept</span>
+                    </div>
+                    <div class="detail-item">
+                        <strong data-zh="📅 日期：" data-en="📅 Date:">📅 Date:</strong>
+                        <span>2026.05.20</span>
+                    </div>
+                    <div class="detail-item">
+                        <strong data-zh="🔗 相關連結：" data-en="🔗 Links:">🔗 Links:</strong>
+                        <span><a href="#" class="link">Diva Discord</a> | <a href="#" class="link">Slay Room</a></span>
+                    </div>
+                </div>
+                <div class="register-card glass" id="register-section">
+                    <h3 data-zh="現在就加入我們！" data-en="Join The Slay!">Join The Slay!</h3>
+                    <p data-zh="這不是普通比賽，這是一場革命。" data-en="It's not just a race; it's a movement.">It's not just a race;
+                        it's a movement.</p>
+                    <button class="cta-btn primary-cta full-width" data-zh="立即領取我的皇冠" data-en="Grab My Crown">Grab My
+                        Crown</button>
+                    <p class="terms" data-zh="*同意在此展現你最好的一面" data-en="*Registration implies looking your absolute best">
+                        *Registration implies looking your absolute best</p>
+                </div>
+            </div>
+            <div class="map-wrapper floating-sass">
+                <iframe
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d14332.222956275466!2d-151.74591465223005!3d-16.50550013009761!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x76bda31e9c20a9a1%3A0xcfabcbf81bb95ec6!2sBora%20Bora!5e0!3m2!1sen!2stw!4v1712563365825!5m2!1sen!2stw"
+                    width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"
+                    referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-logo">Floptrapica Uni <span class="shady-note-small">Always Fabulous</span></div>
+            <p data-zh="© 2026 Floptrapica University. 未經授權，禁止在此亂丟亮粉。"
+                data-en="© 2026 Floptrapica University. Confetti littering strictly prohibited.">© 2026 Floptrapica
+                University. Confetti littering strictly prohibited.</p>
+        </div>
+    </footer>
+
+    <button id="slay-to-top" title="Go to top">👑</button>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
